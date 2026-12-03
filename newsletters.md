@@ -23,3 +23,4 @@
 - [Deep Learning Weekly](https://www.deeplearningweekly.com/)
 - [ThursdAI Newsletter](https://thursdai.news/)
 - [AI Weekly](https://aiweekly.co/) - Discover what AI experts are reading and sharing right now
+- [topfold](https://topfold.fyi/) - A daily brief for AI engineers: the 3–5 stories that change what you build, with why they matter and whether to act now
