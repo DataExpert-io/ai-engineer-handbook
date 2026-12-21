@@ -102,6 +102,7 @@ Top must-join communities for AI Engineering:
   - [Bifrost](https://github.com/maximhq/bifrost) - Open-source, self-hosted AI gateway with multi-provider routing, failover, governance, and observability.
   - [LangSmith](https://smith.langchain.com/)
   - [OpenLLMetry](https://github.com/traceloop/openllmetry)
+  - [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source platform that traces AI agents' model and tool calls, flags failing production runs with LLM-judge detectors, and runs evals against datasets.
 - AI Safety & Guardrails
   - [Guardrails AI](https://www.guardrailsai.com/)
   - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)
