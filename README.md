@@ -101,6 +101,7 @@ Top must-join communities for AI Engineering:
   - [Helicone](https://www.helicone.ai/)
   - [Bifrost](https://github.com/maximhq/bifrost) - Open-source, self-hosted AI gateway with multi-provider routing, failover, governance, and observability.
   - [LangSmith](https://smith.langchain.com/)
+  - [LangWatch](https://github.com/langwatch/langwatch) - Open-source platform for tracing, evaluating and testing LLM apps and agents, cloud or self-hosted.
   - [OpenLLMetry](https://github.com/traceloop/openllmetry)
 - AI Safety & Guardrails
   - [Guardrails AI](https://www.guardrailsai.com/)
